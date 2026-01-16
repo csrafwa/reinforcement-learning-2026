@@ -46,11 +46,11 @@
 \title{\textbf{Reproducing Proximal Policy Optimization with Game-Theoretic Extensions: A Comprehensive Study}}
 
 \author{
-    Tongyu Liu (刘桐宇)\\
+    Tongyu Liu\\
     Student ID: 22336154\\
     Reinforcement Learning and Game Theory\\
     Spring 2026\\[0.5em]
-    \texttt{Code: \url{https://github.com/KehaoC/rl-final-2026}}
+    \texttt{Code: \url{https://github.com/csrafwa/reinforcement-learning-2026/}}
 }
 
 \date{}
@@ -60,7 +60,7 @@
 \maketitle
 
 \begin{abstract}
-This report presents a comprehensive from-scratch reproduction of the Proximal Policy Optimization (PPO) algorithm, originally proposed by Schulman et al. in 2017. We implement the PPO-Clip variant with all the key components including the clipped surrogate objective, Generalized Advantage Estimation (GAE), value function clipping, and various implementation details that are crucial for stable training. Our implementation successfully reproduces the paper's results on CartPole-v1 (achieving the maximum score of 500) and LunarLander-v3 (achieving 256.69, significantly exceeding the 200 target). Beyond basic reproduction, we conduct systematic ablation studies on critical hyperparameters including clip ratio, GAE lambda, number of training epochs, and learning rate, providing insights into the algorithm's sensitivity to these choices. Furthermore, we extend PPO to game-theoretic settings by implementing custom matrix game environments (Rock-Paper-Scissors, Matching Pennies) and the Iterated Prisoner's Dilemma, verifying PPO's behavior in competitive scenarios and analyzing strategy emergence. Our experiments reveal that while PPO learns optimal response strategies against various opponents and can discover cooperative strategies when they are individually rational, it does not naturally converge to Nash equilibrium in simultaneous-move zero-sum games without additional mechanisms. We also implement a self-play framework with historical opponent pools and Elo rating tracking. All code, trained models, and experimental logs are publicly available at \url{https://github.com/KehaoC/rl-final-2026}.
+This report presents a comprehensive from-scratch reproduction of the Proximal Policy Optimization (PPO) algorithm, originally proposed by Schulman et al. in 2017. We implement the PPO-Clip variant with all the key components including the clipped surrogate objective, Generalized Advantage Estimation (GAE), value function clipping, and various implementation details that are crucial for stable training. Our implementation successfully reproduces the paper's results on CartPole-v1 (achieving the maximum score of 500) and LunarLander-v3 (achieving 256.69, significantly exceeding the 200 target). Beyond basic reproduction, we conduct systematic ablation studies on critical hyperparameters including clip ratio, GAE lambda, number of training epochs, and learning rate, providing insights into the algorithm's sensitivity to these choices. Furthermore, we extend PPO to game-theoretic settings by implementing custom matrix game environments (Rock-Paper-Scissors, Matching Pennies) and the Iterated Prisoner's Dilemma, verifying PPO's behavior in competitive scenarios and analyzing strategy emergence. Our experiments reveal that while PPO learns optimal response strategies against various opponents and can discover cooperative strategies when they are individually rational, it does not naturally converge to Nash equilibrium in simultaneous-move zero-sum games without additional mechanisms. We also implement a self-play framework with historical opponent pools and Elo rating tracking. All code, trained models, and experimental logs are publicly available at \url{https://github.com/csrafwa/reinforcement-learning-2026}.
 \end{abstract}
 
 \section{Introduction}
@@ -87,7 +87,7 @@ In this project, we aim to achieve a deep understanding of PPO through hands-on 
     \item \textbf{Game-Theoretic Extensions}: We extend PPO to competitive multi-agent settings, designing experiments to study whether it can learn equilibrium strategies in classic games and how it behaves in social dilemmas like the Prisoner's Dilemma. This extension connects the reinforcement learning methodology with game-theoretic concepts covered in this course.
 \end{enumerate}
 
-All code, trained models, configuration files, and experimental logs are publicly available at \url{https://github.com/KehaoC/rl-final-2026} to facilitate reproducibility and further research.
+All code, trained models, configuration files, and experimental logs are publicly available at \url{https://github.com/csrafwa/reinforcement-learning-2026} to facilitate reproducibility and further research.
 
 \subsection{Report Organization}
 
@@ -597,7 +597,7 @@ Our work has several limitations that suggest directions for future research:
 
 We have presented a comprehensive from-scratch implementation of PPO that successfully reproduces the original paper's results on standard benchmarks. Our systematic ablation studies provide practical insights into hyperparameter sensitivity and reveal that some commonly used defaults may not be optimal for all tasks. The game theory extensions demonstrate that PPO can learn sophisticated strategies in multi-agent settings, including the emergence of cooperation when it is individually rational, though it does not naturally find Nash equilibria without additional mechanisms.
 
-This project has deepened our understanding of both the theoretical foundations and practical challenges of policy gradient methods. We hope that our open-source implementation at \url{https://github.com/KehaoC/rl-final-2026} will be useful for others learning about deep reinforcement learning.
+This project has deepened our understanding of both the theoretical foundations and practical challenges of policy gradient methods. We hope that our open-source implementation at \url{https://github.com/csrafwa/reinforcement-learning-2026} will be useful for others learning about deep reinforcement learning.
 
 \subsection*{Acknowledgments}
 
